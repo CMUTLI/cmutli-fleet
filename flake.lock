@@ -3,16 +3,16 @@
     "cmu-web-kilt": {
       "flake": false,
       "locked": {
-        "lastModified": 1796683638,
-        "narHash": "sha256-jcL/trDI3x74hksUoVcWaTPHsh14OF5VCBK5jFuk9rg=",
+        "lastModified": 1796687541,
+        "narHash": "sha256-sinam2BYfhA+4hvxKvbyz4cXhzbl/J8elDAM9qrWWgM=",
         "owner": "cmu-web",
         "repo": "cmu-web-kilt",
-        "rev": "b5766cfaefadb7a318756c6ba9245f5f4f56993d",
+        "rev": "5089397b6b68a2dbdd9ef960674517f537c7345c",
         "type": "github"
       },
       "original": {
         "owner": "cmu-web",
-        "ref": "0.8.31",
+        "ref": "0.8.32",
         "repo": "cmu-web-kilt",
         "type": "github"
       }
