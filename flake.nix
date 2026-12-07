@@ -24,7 +24,7 @@
 
     # Fleet-owned source repositories.
     cmu-web-kilt = {
-      url = "github:cmu-web/cmu-web-kilt/0.8.30";
+      url = "github:cmu-web/cmu-web-kilt/0.8.31";
       flake = false;
     };
 
