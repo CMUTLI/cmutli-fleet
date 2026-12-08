@@ -1,5 +1,18 @@
 {
   "nodes": {
+    "beyondthenoiseai-site": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796693484,
+        "narHash": "sha256-F08+cFGmInwImM6LQae3V2dP4xE/kMVzDLw/SCEU85s=",
+        "type": "tarball",
+        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.0/site.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.0/site.tar.gz"
+      }
+    },
     "cmu-web-kilt": {
       "flake": false,
       "locked": {
@@ -201,6 +214,7 @@
     },
     "root": {
       "inputs": {
+        "beyondthenoiseai-site": "beyondthenoiseai-site",
         "cmu-web-kilt": "cmu-web-kilt",
         "cmutli-dashboards": "cmutli-dashboards",
         "cmutli-fleet-secrets": "cmutli-fleet-secrets",

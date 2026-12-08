@@ -28,6 +28,13 @@
       flake = false;
     };
 
+    # Beyond the Noise, the conference site (profiles/beyondthenoiseai.org.nix),
+    # built by the repository's release workflow.
+    beyondthenoiseai-site = {
+      url = "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.0/site.tar.gz";
+      flake = false;
+    };
+
     # Jekyll & Plaid's docs site, built by the repository's release workflow
     # (a Jekyll build with the github-pages gem, as GitHub Pages does).
     jekyll-and-plaid-site = {
