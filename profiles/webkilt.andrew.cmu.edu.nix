@@ -7,22 +7,36 @@
 
 let
   # Each template line's docs, served under its own number: line 0 is the
-  # current CMU template. Add a line's flake input here when it ships.
+  # current CMU template. Add a line's flake inputs here when it ships:
+  # release is the line's release tag, and docs is that tag or a docs-only
+  # fix after it (see Publish a Docs-Only Fix in the kit's DEVELOPMENT.md).
   lines = {
-    "0" = inputs.cmu-web-kilt;
+    "0" = {
+      release = inputs.cmu-web-kilt;
+      docs = inputs.cmu-web-kilt-docs;
+    };
   };
   # The line that the site's root redirects to.
   rootLine = "0";
   # Each line's docs in its own directory, with the kit's own css/ and js/
-  # beside the docs' own, as the kit's GitHub Pages workflow lays them out
+  # beside the docs' own, as the kit's GitHub Pages workflow lays them out.
+  # Stop the build if a line's docs pin changes what the kit publishes
+  # (bin/, css/, js/ and packages/) since its release: that change needs a
+  # release of the kit.
   site = pkgs.runCommand "webkilt-andrew-cmu-edu" { } (
     lib.concatStrings (
       lib.mapAttrsToList (line: kit: ''
+        for shipped in bin css js packages; do
+          if ! diff -rq ${kit.release}/$shipped ${kit.docs}/$shipped; then
+            echo "Line ${line}'s docs pin changes $shipped/ since its release: release the kit instead." >&2
+            exit 1
+          fi
+        done
         mkdir -p $out
-        cp -r ${kit}/docs $out/${line}
+        cp -r ${kit.docs}/docs $out/${line}
         chmod -R u+w $out/${line}
-        cp ${kit}/css/*.css $out/${line}/css/
-        cp ${kit}/js/*.js $out/${line}/js/
+        cp ${kit.release}/css/*.css $out/${line}/css/
+        cp ${kit.release}/js/*.js $out/${line}/js/
       '') lines
     )
   );

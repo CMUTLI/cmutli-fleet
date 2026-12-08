@@ -30,6 +30,23 @@
         "type": "github"
       }
     },
+    "cmu-web-kilt-docs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796757916,
+        "narHash": "sha256-1Op0oORus3Xc1TLe4qSQrh8zTZ0/wqLMxtIy/Uhj98g=",
+        "owner": "cmu-web",
+        "repo": "cmu-web-kilt",
+        "rev": "ed10a7cc7137ef6ef1a92f315a7518d6312f77cd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cmu-web",
+        "repo": "cmu-web-kilt",
+        "rev": "ed10a7cc7137ef6ef1a92f315a7518d6312f77cd",
+        "type": "github"
+      }
+    },
     "cmutli-dashboards": {
       "flake": false,
       "locked": {
@@ -216,6 +233,7 @@
       "inputs": {
         "beyondthenoiseai-site": "beyondthenoiseai-site",
         "cmu-web-kilt": "cmu-web-kilt",
+        "cmu-web-kilt-docs": "cmu-web-kilt-docs",
         "cmutli-dashboards": "cmutli-dashboards",
         "cmutli-fleet-secrets": "cmutli-fleet-secrets",
         "cmutli-fleet-vendor": "cmutli-fleet-vendor",

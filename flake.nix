@@ -27,6 +27,12 @@
       url = "github:cmu-web/cmu-web-kilt/0.8.33";
       flake = false;
     };
+    # The Web Kilt docs site's docs: the release above, or a docs-only fix
+    # after it (profiles/webkilt.andrew.cmu.edu.nix).
+    cmu-web-kilt-docs = {
+      url = "github:cmu-web/cmu-web-kilt/ed10a7cc7137ef6ef1a92f315a7518d6312f77cd";
+      flake = false;
+    };
 
     # Beyond the Noise, the conference site (profiles/beyondthenoiseai.org.nix),
     # built by the repository's release workflow.
