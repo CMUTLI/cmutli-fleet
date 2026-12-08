@@ -16,16 +16,16 @@
     "cmu-web-kilt": {
       "flake": false,
       "locked": {
-        "lastModified": 1796751394,
-        "narHash": "sha256-xdjI+7/9YM95TFcvSxQcAI65CQOM7OBFHBlBsupW6Ys=",
+        "lastModified": 1796765403,
+        "narHash": "sha256-0Oe87rtu3K5Ly/ctKwc1KkFkX/iECIYzFlAtR7aUkLk=",
         "owner": "cmu-web",
         "repo": "cmu-web-kilt",
-        "rev": "2c7e1560a7ade6d7448ad6e0a3a8f363ff40f7aa",
+        "rev": "a53bd36b44634ff33dc8541ef3539a58bcaf11bf",
         "type": "github"
       },
       "original": {
         "owner": "cmu-web",
-        "ref": "0.8.33",
+        "ref": "0.8.34",
         "repo": "cmu-web-kilt",
         "type": "github"
       }
@@ -33,17 +33,17 @@
     "cmu-web-kilt-docs": {
       "flake": false,
       "locked": {
-        "lastModified": 1796757916,
-        "narHash": "sha256-1Op0oORus3Xc1TLe4qSQrh8zTZ0/wqLMxtIy/Uhj98g=",
+        "lastModified": 1796765403,
+        "narHash": "sha256-0Oe87rtu3K5Ly/ctKwc1KkFkX/iECIYzFlAtR7aUkLk=",
         "owner": "cmu-web",
         "repo": "cmu-web-kilt",
-        "rev": "ed10a7cc7137ef6ef1a92f315a7518d6312f77cd",
+        "rev": "a53bd36b44634ff33dc8541ef3539a58bcaf11bf",
         "type": "github"
       },
       "original": {
         "owner": "cmu-web",
+        "ref": "0.8.34",
         "repo": "cmu-web-kilt",
-        "rev": "ed10a7cc7137ef6ef1a92f315a7518d6312f77cd",
         "type": "github"
       }
     },
