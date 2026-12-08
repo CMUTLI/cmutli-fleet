@@ -24,13 +24,13 @@
 
     # Fleet-owned source repositories.
     cmu-web-kilt = {
-      url = "github:cmu-web/cmu-web-kilt/0.8.35";
+      url = "github:cmu-web/cmu-web-kilt/0.8.36";
       flake = false;
     };
     # The Web Kilt docs site's docs: the release above, or a docs-only fix
     # after it (profiles/webkilt.andrew.cmu.edu.nix).
     cmu-web-kilt-docs = {
-      url = "github:cmu-web/cmu-web-kilt/0.8.35";
+      url = "github:cmu-web/cmu-web-kilt/0.8.36";
       flake = false;
     };
 
