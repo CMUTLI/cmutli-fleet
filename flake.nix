@@ -43,7 +43,7 @@
     # Beyond the Noise, the conference site (profiles/beyondthenoiseai.org.nix),
     # built by the repository's release workflow.
     beyondthenoiseai-site = {
-      url = "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.0/site.tar.gz";
+      url = "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.1/site.tar.gz";
       flake = false;
     };
 
