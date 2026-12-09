@@ -33,6 +33,12 @@
       url = "github:cmu-web/cmu-web-kilt/0.8.37";
       flake = false;
     };
+    # Release line 1's docs (webkilt.andrew.cmu.edu/1/), from the 1.x branch
+    # until line 1 has a release.
+    cmu-web-kilt-1x = {
+      url = "github:cmu-web/cmu-web-kilt/1.x";
+      flake = false;
+    };
 
     # Beyond the Noise, the conference site (profiles/beyondthenoiseai.org.nix),
     # built by the repository's release workflow.

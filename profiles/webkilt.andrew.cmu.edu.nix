@@ -15,6 +15,11 @@ let
       release = inputs.cmu-web-kilt;
       docs = inputs.cmu-web-kilt-docs;
     };
+    # No release yet: the kit and docs both come from the 1.x branch
+    "1" = {
+      release = inputs.cmu-web-kilt-1x;
+      docs = inputs.cmu-web-kilt-1x;
+    };
   };
   # The line that the site's root redirects to.
   rootLine = "0";
@@ -27,6 +32,10 @@ let
     lib.concatStrings (
       lib.mapAttrsToList (line: kit: ''
         for shipped in bin css js packages; do
+          # Skip a folder neither pin has (line 1 has no bin/)
+          if [ ! -e ${kit.release}/$shipped ] && [ ! -e ${kit.docs}/$shipped ]; then
+            continue
+          fi
           if ! diff -rq ${kit.release}/$shipped ${kit.docs}/$shipped; then
             echo "Line ${line}'s docs pin changes $shipped/ since its release: release the kit instead." >&2
             exit 1
