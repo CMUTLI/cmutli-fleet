@@ -3,14 +3,14 @@
     "beyondthenoiseai-site": {
       "flake": false,
       "locked": {
-        "lastModified": 1796831070,
-        "narHash": "sha256-Ix2V0be64l3CMiMeINYB0G8XPAJ77d95ysrHRcKeG20=",
+        "lastModified": 1796833617,
+        "narHash": "sha256-0jHHp47KMR6oeDz4CeyIftvAoHSqyqqGBrYRVFzVVp0=",
         "type": "tarball",
-        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.1/site.tar.gz"
+        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.2.0/site.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.1.1/site.tar.gz"
+        "url": "https://github.com/CMUTLI/cmutli-beyondthenoiseai/releases/download/0.2.0/site.tar.gz"
       }
     },
     "cmu-web-kilt": {
