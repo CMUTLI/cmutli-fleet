@@ -15,7 +15,7 @@ let
       release = inputs.cmu-web-kilt;
       docs = inputs.cmu-web-kilt-docs;
     };
-    # No release yet: the kit and docs both come from the 1.x branch
+    # A release candidate: the kit and docs both come from its tag
     "1" = {
       release = inputs.cmu-web-kilt-1x;
       docs = inputs.cmu-web-kilt-1x;

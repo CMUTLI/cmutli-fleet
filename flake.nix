@@ -33,10 +33,10 @@
       url = "github:cmu-web/cmu-web-kilt/0.8.37";
       flake = false;
     };
-    # Release line 1's docs (webkilt.andrew.cmu.edu/1/), from the 1.x branch
-    # until line 1 has a release.
+    # Release line 1's docs (webkilt.andrew.cmu.edu/1/), at its latest
+    # release candidate until 1.0.0.
     cmu-web-kilt-1x = {
-      url = "github:cmu-web/cmu-web-kilt/1.x";
+      url = "github:cmu-web/cmu-web-kilt/1.0.0-rc.2";
       flake = false;
     };
 
