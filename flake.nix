@@ -30,7 +30,7 @@
     # The Web Kilt docs site's docs: the release above, or a docs-only fix
     # after it (profiles/webkilt.andrew.cmu.edu.nix).
     cmu-web-kilt-docs = {
-      url = "github:cmu-web/cmu-web-kilt/0.8.36";
+      url = "github:cmu-web/cmu-web-kilt/3a98e0012ef56c827fffcab750d51b8e9fe5f73e";
       flake = false;
     };
 
