@@ -56,7 +56,7 @@
     # Release line 1's docs (/jekyll-and-plaid/1/), at its latest release
     # candidate until 1.0.0.
     jekyll-and-plaid-1x-site = {
-      url = "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz";
+      url = "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.4/site.tar.gz";
       flake = false;
     };
 

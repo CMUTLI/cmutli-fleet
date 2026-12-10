@@ -175,14 +175,14 @@
     "jekyll-and-plaid-1x-site": {
       "flake": false,
       "locked": {
-        "lastModified": 1796943977,
-        "narHash": "sha256-ZhT/hciE1ynMi8M0ZQNYwdek50apEcTykOwXrqD3+JQ=",
+        "lastModified": 1796945419,
+        "narHash": "sha256-HICXYa/oADl1cn3ACS8akiPlRmj4bYXwhrE2tWXnF80=",
         "type": "tarball",
-        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz"
+        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.4/site.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz"
+        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.4/site.tar.gz"
       }
     },
     "jekyll-and-plaid-site": {
