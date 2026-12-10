@@ -34,10 +34,9 @@
       flake = false;
     };
     # Release line 1's docs (webkilt.andrew.cmu.edu/1/), at its latest
-    # release candidate until 1.0.0, or a docs-only fix after it: 1.0.0-rc.5
-    # plus retaken images.
+    # release candidate until 1.0.0, or a docs-only fix after it.
     cmu-web-kilt-1x = {
-      url = "github:cmu-web/cmu-web-kilt/ed96458d4c7d4dee6264eb0732a96775a8099331";
+      url = "github:cmu-web/cmu-web-kilt/1.0.0-rc.6";
       flake = false;
     };
 
