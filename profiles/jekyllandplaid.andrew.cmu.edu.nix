@@ -8,6 +8,7 @@ let
   # here when it ships.
   lines = {
     "0" = inputs.jekyll-and-plaid-site;
+    "1" = inputs.jekyll-and-plaid-1x-site;
   };
   # The line that the folder's root redirects to.
   rootLine = "0";

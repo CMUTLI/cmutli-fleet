@@ -172,6 +172,19 @@
         "type": "github"
       }
     },
+    "jekyll-and-plaid-1x-site": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796943977,
+        "narHash": "sha256-ZhT/hciE1ynMi8M0ZQNYwdek50apEcTykOwXrqD3+JQ=",
+        "type": "tarball",
+        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz"
+      }
+    },
     "jekyll-and-plaid-site": {
       "flake": false,
       "locked": {
@@ -258,6 +271,7 @@
         "cmutli-login-pages": "cmutli-login-pages",
         "disko": "disko",
         "home-manager": "home-manager",
+        "jekyll-and-plaid-1x-site": "jekyll-and-plaid-1x-site",
         "jekyll-and-plaid-site": "jekyll-and-plaid-site",
         "kith-and-kirr": "kith-and-kirr",
         "kith-and-kirr-site": "kith-and-kirr-site",

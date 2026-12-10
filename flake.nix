@@ -53,6 +53,12 @@
       url = "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/0.2.13/site.tar.gz";
       flake = false;
     };
+    # Release line 1's docs (/jekyll-and-plaid/1/), at its latest release
+    # candidate until 1.0.0.
+    jekyll-and-plaid-1x-site = {
+      url = "https://github.com/cmu-web/cmu-web-jekyll-and-plaid/releases/download/1.0.0-rc.3/site.tar.gz";
+      flake = false;
+    };
 
     # Kith & Kirr, a Grouper theme (profiles/kith-and-kirr.themes.andrew.cmu.edu.nix):
     # the repository at the release, for the theme and the demo's settings,
