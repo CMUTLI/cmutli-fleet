@@ -36,7 +36,7 @@
     # Release line 1's docs (webkilt.andrew.cmu.edu/1/), at its latest
     # release candidate until 1.0.0.
     cmu-web-kilt-1x = {
-      url = "github:cmu-web/cmu-web-kilt/1.0.0-rc.2";
+      url = "github:cmu-web/cmu-web-kilt/1.0.0-rc.5";
       flake = false;
     };
 
