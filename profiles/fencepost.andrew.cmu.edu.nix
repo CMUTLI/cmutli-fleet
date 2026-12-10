@@ -3,8 +3,8 @@
 let
   # The app (cmu-web/cmu-web-fencepost), pinned by digest. Null leaves the
   # container and the site out.
-  # 0.2.3
-  image = "ghcr.io/cmu-web/cmu-web-fencepost@sha256:4b620eb1cd0c98606fa82569bfdf9ab8fb59345d2d321bf17c8b76a06514fdf5";
+  # 0.3.1
+  image = "ghcr.io/cmu-web/cmu-web-fencepost@sha256:966a713121b1d56ae4e8aff7ffad7d114bad175702855c393056c65f1d9e80c6";
 
   httpsOnly = ''
     if ($scheme = http) {
