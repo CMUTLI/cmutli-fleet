@@ -3,8 +3,8 @@
 let
   # The app (cmu-web/cmu-web-qrnegie), pinned by digest. Null leaves the
   # container and the site out.
-  # 0.4.10
-  image = "ghcr.io/cmu-web/cmu-web-qrnegie@sha256:00d981f3e06124d755891fc347a62c5d7e746b9e4e51c648f5bd079c55520afe";
+  # 0.6.1
+  image = "ghcr.io/cmu-web/cmu-web-qrnegie@sha256:b29fe308bcda8eca5bf7d1dec435d2f7823d54ebe77e126f3a0af85662d3f731";
 
   httpsOnly = ''
     if ($scheme = http) {
