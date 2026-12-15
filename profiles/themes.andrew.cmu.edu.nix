@@ -44,7 +44,7 @@ in
       services.nginx.virtualHosts."themes.andrew.cmu.edu" = {
         forceSSL = true;
         enableACME = true;
-        locations."= /".return = "302 https://cmu-web.github.io/";
+        locations."= /".return = "302 https://cmu-web.andrew.cmu.edu/";
         locations."/".return = "404";
       };
     }
