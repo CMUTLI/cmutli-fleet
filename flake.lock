@@ -83,11 +83,11 @@
     "cmutli-fleet-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1793734927,
-        "narHash": "sha256-7E9tl9DH6QrqD50DHuUMcc6hWz1fL/4kEw+HztW/oCE=",
+        "lastModified": 1797509490,
+        "narHash": "sha256-HM8RSAr33ZY3NfiulCU/WQJAhhqOOq9KrbDQowU3rmw=",
         "ref": "refs/heads/main",
-        "rev": "70925f22b995c5a9476ae80f0fb454b4caad06f2",
-        "revCount": 27,
+        "rev": "95d4b5750b61b527915b160b6bd4d813742bbbf4",
+        "revCount": 29,
         "type": "git",
         "url": "ssh://git@github.com/CMUTLI/cmutli-fleet-secrets.git"
       },
